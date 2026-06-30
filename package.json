@@ -11,7 +11,7 @@
     "predeploy":"npm run build",
     "deploy":"gh-pages -d bui"
   },
-  "homepage": "http://<rraju606089>.github.io/imdb-clone",
+  "homepage": "http://<rraju606089>.github.io/http://localhost:5173/imdb-clone/",
   "dependencies": {
     "@tailwindcss/vite": "^4.3.1",
     "axios": "^1.18.1",
