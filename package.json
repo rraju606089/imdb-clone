@@ -11,7 +11,7 @@
     "predeploy":"npm run build",
     "deploy":"gh-pages -d build"
   },
-  "homepage": "http://<localhost:5173/>.github.io/<https://github.com/rraju606089/Movie-Explorer-Web-Application-Front_End.git>",
+  "homepage": "http://localhost:5173/.github.io/https://github.com/rraju606089/Movie-Explorer-Web-Application-Front_End.git",
   "dependencies": {
     "@tailwindcss/vite": "^4.3.1",
     "axios": "^1.18.1",
